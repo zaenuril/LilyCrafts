@@ -1,0 +1,32 @@
+[
+{
+  "directory": "C:/Users/zainu/Lily/build",
+  "command": "C:\\winlibs-x86_64-posix-seh-gcc-14.2.0-llvm-19.1.7-mingw-w64ucrt-12.0.0-r3\\mingw64\\bin\\g++.exe  @CMakeFiles\\Lily.dir\\includes_CXX.rsp -g -std=gnu++20 -o CMakeFiles\\Lily.dir\\src\\main.cpp.obj -c C:\\Users\\zainu\\Lily\\src\\main.cpp",
+  "file": "C:/Users/zainu/Lily/src/main.cpp",
+  "output": "CMakeFiles/Lily.dir/src/main.cpp.obj"
+},
+{
+  "directory": "C:/Users/zainu/Lily/build",
+  "command": "C:\\winlibs-x86_64-posix-seh-gcc-14.2.0-llvm-19.1.7-mingw-w64ucrt-12.0.0-r3\\mingw64\\bin\\g++.exe  @CMakeFiles\\Lily.dir\\includes_CXX.rsp -g -std=gnu++20 -o CMakeFiles\\Lily.dir\\src\\game.cpp.obj -c C:\\Users\\zainu\\Lily\\src\\game.cpp",
+  "file": "C:/Users/zainu/Lily/src/game.cpp",
+  "output": "CMakeFiles/Lily.dir/src/game.cpp.obj"
+},
+{
+  "directory": "C:/Users/zainu/Lily/build",
+  "command": "C:\\winlibs-x86_64-posix-seh-gcc-14.2.0-llvm-19.1.7-mingw-w64ucrt-12.0.0-r3\\mingw64\\bin\\g++.exe  @CMakeFiles\\Lily.dir\\includes_CXX.rsp -g -std=gnu++20 -o CMakeFiles\\Lily.dir\\src\\player.cpp.obj -c C:\\Users\\zainu\\Lily\\src\\player.cpp",
+  "file": "C:/Users/zainu/Lily/src/player.cpp",
+  "output": "CMakeFiles/Lily.dir/src/player.cpp.obj"
+},
+{
+  "directory": "C:/Users/zainu/Lily/build",
+  "command": "C:\\winlibs-x86_64-posix-seh-gcc-14.2.0-llvm-19.1.7-mingw-w64ucrt-12.0.0-r3\\mingw64\\bin\\g++.exe  @CMakeFiles\\Lily.dir\\includes_CXX.rsp -g -std=gnu++20 -o CMakeFiles\\Lily.dir\\src\\weapon.cpp.obj -c C:\\Users\\zainu\\Lily\\src\\weapon.cpp",
+  "file": "C:/Users/zainu/Lily/src/weapon.cpp",
+  "output": "CMakeFiles/Lily.dir/src/weapon.cpp.obj"
+},
+{
+  "directory": "C:/Users/zainu/Lily/build",
+  "command": "C:\\winlibs-x86_64-posix-seh-gcc-14.2.0-llvm-19.1.7-mingw-w64ucrt-12.0.0-r3\\mingw64\\bin\\g++.exe  @CMakeFiles\\Lily.dir\\includes_CXX.rsp -g -std=gnu++20 -o CMakeFiles\\Lily.dir\\src\\enemy.cpp.obj -c C:\\Users\\zainu\\Lily\\src\\enemy.cpp",
+  "file": "C:/Users/zainu/Lily/src/enemy.cpp",
+  "output": "CMakeFiles/Lily.dir/src/enemy.cpp.obj"
+}
+]
