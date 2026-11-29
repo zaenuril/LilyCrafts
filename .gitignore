@@ -1,49 +1,17 @@
-# Build directories
+# Build
 build/
 cmake-build-*/
 
-# Compiled binaries
+# Clangd
+.cache/
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+
+# Compiled files
 *.exe
-*.dll
 *.o
 *.obj
-*.a
-*.lib
-
-# CMake generated files
-CMakeCache.txt
-CMakeFiles/
-cmake_install.cmake
-Makefile
-
-# IDE
-.vscode/
-.idea/
-
-# OS
-.DS_Store
-Thumbs.db# Build directories
-build/
-cmake-build-*/
-
-# Compiled binaries
-*.exe
 *.dll
-*.o
-*.obj
-*.a
-*.lib
-
-# CMake generated files
-CMakeCache.txt
-CMakeFiles/
-cmake_install.cmake
-Makefile
-
-# IDE
-.vscode/
-.idea/
-
-# OS
-.DS_Store
-Thumbs.db
